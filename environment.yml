@@ -1,0 +1,11 @@
+name: ad_safe_lab
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - pandas
+      - scikit-learn
+      - tensorflow
+      - matplotlib
