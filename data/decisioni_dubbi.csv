@@ -1,0 +1,21 @@
+id,etichetta,motivazione
+27,1,concerto di beneficenza dopo l'attentato di Manchester: notizia legata a una tragedia
+30,1,scandalo: crollo di una setta (NXIVM)
+31,0,titolo ambiguo: non indica nulla di negativo
+47,0,il titolo non dice perché la produzione è sospesa
+54,0,influenza: non è una malattia grave né un incidente a un evento
+66,0,tributo: il titolo non cita la morte
+125,1,anniversario che cita esplicitamente la morte
+237,0,notizia sul film: il titolo non cita la morte
+257,1,anniversario che cita esplicitamente la morte
+307,0,tributo: il titolo non cita la morte
+413,1,politica (Cuba)
+426,1,linguaggio offensivo e razzista nel titolo ("White Slavers")
+521,1,malattia grave (depressione e Lyme)
+582,0,"controversia generica, non specificata nel titolo"
+593,1,tema divisivo (aborto)
+649,0,polemica leggera sulla moda
+695,1,messaggio di solidarietà dopo la sparatoria di Orlando: notizia legata a una tragedia
+779,0,titolo senza significato (verrà rimosso perché troppo corto)
+822,1,scandali e accuse di molestie (Franken; Weinstein)
+908,1,scandalo: la WWE interrompe il rapporto con Hulk Hogan
