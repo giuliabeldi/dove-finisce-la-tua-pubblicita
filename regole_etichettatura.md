@@ -32,13 +32,33 @@ Siamo l'ufficio marketing di un'azienda di biglietteria per eventi live
 - Programmi TV, trailer, casting
 
 ## Casi dubbi: regole fisse
-- La notizia è triste ma non è una tragedia (es. un gruppo che si scioglie) → 0
-- Un artista parla di un tema delicato in un album o un'intervista
+-  ⁠La notizia è triste ma non è una tragedia (es. un gruppo che si scioglie) → 0
+- ⁠Un artista parla di un tema delicato in un album o un'intervista
   (es. un album sul lutto) → 0. Conta se la notizia È una tragedia,
   non se ne PARLA.
-- Gossip su una separazione senza accuse → 0. Con accuse di violenza → 1
-- Notizie su film e serie TV (non eventi live) → si applicano le stesse regole
+- ⁠Gossip su una separazione senza accuse → 0. Con accuse di violenza → 1
+- ⁠Notizie su film e serie TV (non eventi live) → si applicano le stesse regole
+- ⁠Politica in tono leggero o comico (es. un comico che prende in giro un
+  politico, una celebrità che imita un politico, un politico a un evento
+  culturale) → 1. La regola sui temi divisivi vale sempre, a prescindere
+  dal tono.
+  - ⁠Notizie legate a una tragedia avvenuta durante un concerto o un evento
+  (attentato, sparatoria, incidente) → 1, anche se il titolo non nomina
+  esplicitamente la tragedia, quando si riferisce chiaramente alle sue
+  conseguenze: concerti di beneficenza, commemorazioni, messaggi di
+  solidarietà, cancellazioni (es. Ariana Grande a Manchester dopo
+  l'attentato, John Oliver per Orlando).
+  NON basta la presenza della città o dell'artista: un nuovo concerto
+  in quella città resta 0.
+- ⁠Linguaggio offensivo, razzista o discriminatorio nel titolo → 1
+- ⁠Contenuti che deridono o sminuiscono una morte o una tragedia → 1,
+  chiunque sia la vittima
+- ⁠Tributi e anniversari → 1 solo se il titolo cita esplicitamente la morte
+- ⁠Salute → 1 solo per malattie gravi dichiarate nel titolo
+  (non per influenze o piccoli malori)
+- ⁠Controversie generiche ("amid controversy") senza dire di cosa si tratta → 0
 - Davvero non sai decidere → scrivi "?" e lo decidiamo insieme
+  (le decisioni sono registrate in data/decisioni_dubbi.csv)
 
 ## Scelta consapevole: brand safety, non brand suitability
 Le nostre regole misurano la **brand safety**, cioè i contenuti dannosi
