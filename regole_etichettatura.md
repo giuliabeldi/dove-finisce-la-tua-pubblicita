@@ -38,6 +38,8 @@ Siamo l'ufficio marketing di un'azienda di biglietteria per eventi live
   non se ne PARLA.
 - ⁠Gossip su una separazione senza accuse → 0. Con accuse di violenza → 1
 - ⁠Notizie su film e serie TV (non eventi live) → si applicano le stesse regole
+- Morte di personaggi di fantasia (film, serie TV, libri) → 0: non è una tragedia reale (es. la morte di Poussey in "Orange Is The New Black").
+Allo stesso modo, parole come "dead" nei titoli di serie (es. "The Walking Dead") non indicano un lutto.
 - ⁠Politica in tono leggero o comico (es. un comico che prende in giro un
   politico, una celebrità che imita un politico, un politico a un evento
   culturale) → 1. La regola sui temi divisivi vale sempre, a prescindere
