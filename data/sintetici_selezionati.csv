@@ -1,0 +1,445 @@
+headline,tipo,similarita_max,id,etichetta,sintetico
+Fashion Icon Sells Majority Shares In Her Brand After Board Meeting,9,0.20671869775546817,S1,1,1
+Last Minute Cancellation For Horizon Fest Leaves Travelers Stranded,2,0.10596247267239292,S2,1,1
+Celebrity Fitness Coach Sparks Outrage With Anti Vaccination Comments,6,0.2796788174906478,S3,1,1
+Actor Detained By Police After Alleged High Speed Chase,4,0.17106219997220232,S4,1,1
+Talk Show Host Suspended For Slanderous Remarks Against Minority Group,7,0.14605296709506904,S5,1,1
+Pop Sensation Questioned By Authorities In Smuggling Incident,4,0.0784541829912776,S6,1,1
+New Policy Restricts Fan To Fan Trades Sparking Angry Litigation,3,0.25200837275320687,S7,1,1
+Digital Queue Frozen For Hours Spawns Outrage Among Fans,2,0.19119662953296923,S8,1,1
+Action Star Urges Stricter Sentences For Gun Offenses Nationwide,6,0.10197823485061258,S9,1,1
+Failing Laser Equipment Sparks Smoldering Onstage Fire In Chicago,1,0.13060630429977035,S10,1,1
+Arbitrary Surcharge Pushes Price Out Of Reach For Teens,2,0.10377293649605879,S11,1,1
+Jazz Pianist Sued By Former Manager Over Missing Royalty Millions,4,0.19993665053346665,S12,1,1
+Veteran Stand Up Comedian Passes Away At Sixty Two,5,0.16229701581989153,S13,1,1
+Folk Singer Apprehended For Outstanding Warrants In Nashville,4,0.13887995442313084,S14,1,1
+Frantic Fans Watch Virtual Queues Rebound To Fifty Thousand,2,0.10400086998819794,S15,1,1
+Hip Hop Icon Sued After Organizing Pro Immigration Concert Row,6,0.22334963612551054,S16,1,1
+Indie Rock Duo Deletes Entire Instagram History Prompting Intense Speculation,9,0.163062533688096,S17,1,1
+Cracked Floorboards Force Last Minute Relocation For Indie Show,1,0.15699793184225533,S18,1,1
+Artist Union Boycotts Major Promoter Over Unfair Revenue Splits,3,0.1565803371072576,S19,1,1
+Pop Diva Steps Back From Public View Focuses On Healing Journey,9,0.11447314136330745,S20,1,1
+Pop Icon Performs Acoustic Healing Tracks For Troubled Community Members,8,0.06842857091470297,S21,1,1
+Pop Diva Faces Angry Protests After Endorsement Of Mayor,6,0.13583514935018792,S22,1,1
+Pop Band Secretly Postpones Global Arena Tour Until Next Fall Season,9,0.1773704834518024,S23,1,1
+Frustrated Listeners Left In Virtual Line As Site Fails,2,0.12137012132849219,S24,1,1
+Website Crash Ruining Chance To Witness Reunion Tour Opener,2,0.14564604255635272,S25,1,1
+Broken Check In Scanners Turn Gate Lines Into Nightmare,2,0.15180845934069892,S26,1,1
+Folk Group Cancels Tour Amid Mounting Slander Controversy Online,7,0.2250197501197365,S27,1,1
+Singer Cancels Multi Million Dollar Residency After Just Two Opening Nights,9,0.1384761284683303,S28,1,1
+Massive Outage Prevents Thousands From Entering Stadium On Time,2,0.1558280485896639,S29,1,1
+Refund Portal Glitch Lockout For Devastated Symphony Patrons,2,0.14530450683389562,S30,1,1
+Staging Healing Memorial Festival In Detroit Raises Millions For Safety,8,0.14827707319608988,S31,1,1
+App Error Erases Purchased Entries From Digital Wallets,2,0.0,S32,1,1
+Aggressive Contracts Force Small Bands To Pay Huge Commissions,3,0.1440724664152193,S33,1,1
+Overcrowding Sparks Panic In The Pit During Nova Star Performance,1,0.12463675718108791,S34,1,1
+Acoustic Duo Erases Dates From Tour Poster Stirring Concern Online,9,0.14648951233348698,S35,1,1
+Fake Wristband Scam Leaves Hundreds Locked Outside Arena,2,0.13680264740959577,S36,1,1
+Legendary Vocalist Indicted For Alleged Artwork Smuggling Schemes,4,0.17044543709861934,S37,1,1
+Rapper Sued By Designer Over Alleged Copyright Infringement,4,0.19136395673184714,S38,1,1
+Indie Singer Social Media Accounts Disappear Overnight Causing Widespread Fan Concern,9,0.16975186698478698,S39,1,1
+Indie Artist Faces Threatening Backlash After Voting Rights Speech,6,0.14848037775721495,S40,1,1
+Pop Diva Denies Rumors Of Bitter Backstage Brawl,4,0.1274408410790033,S41,1,1
+Singer Removes Recent Press Release From Official Web Platform Mysteriously,9,0.1229881878652188,S42,1,1
+Overheated Lighting Rig Causes Emergency Evacuation In Boston,1,0.145287079686451,S43,1,1
+Pianist Sparking Conversation After Protesting New Energy Exploration Law,6,0.1473370249698628,S44,1,1
+Stage Collapse At Apex Festival Sends Seven Crew Members To Hospital,1,0.13144914247786815,S45,1,1
+Untamed Confetti Cannon Blast Temporarily Blinds Country Duo Singer,1,0.1458789027239671,S46,1,1
+Indie Frontman Dropped By Label Following Highly Offensive Comments,7,0.16394327965113076,S47,1,1
+Rising Star Drops Out Of Film Following Secret Recording Leak,4,0.15894900812350868,S48,1,1
+Shattered Dreams As System Crash Cancels Complete Transaction,2,0.14972198829299074,S49,1,1
+Symphony Conductor Rushed To Hospital Mid Performance In Boston,5,0.1477586486052475,S50,1,1
+Symphony Performs Tearful Tribute In Honor Of Fallen Classical Musician,8,0.13464924292704553,S51,1,1
+Indie Singer Promotes Direct Activism For Housing Rights Online,6,0.12716963277892798,S52,1,1
+Vanguard Musicians Release Dedicated Benefit Track For Healing Trust Funds,8,0.1674308218372152,S53,1,1
+State Regulators Demanding Transparency From Mega Ticket Merchant,3,0.16689031948815478,S54,1,1
+Dehydration Crisis Overwhelms Medical Staff At Mojave Desert Fest,1,0.21538476182774838,S55,1,1
+Pop Star Unveils Special Memorial Single With Profits Aiding Victims,8,0.16884615339288195,S56,1,1
+Pop Community Combines Forces For Unforgettable Healing Benefit Concert Night,8,0.11887515080309535,S57,1,1
+Famed Chef Cancels New Restaurant Opening Leaving Investors Deeply Concerned,9,0.12878157432047646,S58,1,1
+Indie Community Mourns Unexpected Demise Of Visionary Keyboardist,5,0.0,S59,1,1
+Community Mourns Sudden Tragic Loss Of Experimental Electronic Pioneer,5,0.13270104649097644,S60,1,1
+Reality Star Faces Fierce Backlash For Insensitive Remarks On Homelessness,7,0.2183382362785765,S61,1,1
+Exposed Wiring Sparks Panic Among First Row Concertgoers,1,0.08647644378879717,S62,1,1
+Eerily Quiet Social Accounts Of Pop Diva Stir Worry Among Fanbase,9,0.1506759518360345,S63,1,1
+Tears In Nashville As Legendary Producer Passes Away Quietly,5,0.13961097999411481,S64,1,1
+Rapper Releases Cryptic Apologetic Video Foraging Understanding From Eager Followers,9,0.1057216330304628,S65,1,1
+Promoter Faces Lawsuit After Skipping Mandatory Security Audits,3,0.13493610166472952,S66,1,1
+Rising Actor Leaves Cast Of Hit Sci Fi Series Citing Burnout,9,0.1560308847162845,S67,1,1
+Fuming Concertgoers Sue Over Non Refundable VIP Upgrade Packages,2,0.0,S68,1,1
+Acclaimed Young Actress Found Dead In Hotel Room Today,5,0.2304241180408141,S69,1,1
+Pop Icon Battles Life Threatening Infection In Intensive Care,5,0.1453185427298472,S70,1,1
+Acclaimed Novelist Stops Publishing Next Book Due To Creative Structural Reevaluation,9,0.0,S71,1,1
+Secret Kickbacks Uncovered In High Profile Promotional Dealings,3,0.10514299839762717,S72,1,1
+Bizarre Surcharge Trio Triples Original Price Of Intimate Gig,2,0.1174340412484102,S73,1,1
+Phantom Listings Duped Hopeless Romantics Seeking Valentines Show,2,0.1626105627348263,S74,1,1
+Veteran Guitarist Cancels Upcoming Live Cast Interviews At Short Notice,9,0.19715815052717764,S75,1,1
+Legendary Songwriter Loses Fight Against Chronic Pulmonary Sickness,5,0.11181712699854995,S76,1,1
+Pop World Mourns Demise Of Teen Idol In California,5,0.1566497268547744,S77,1,1
+Denied Reimbursements Following Show Relocation Generates Public Fury,2,0.17781565449609832,S78,1,1
+Postponed Metal Fest Refuses To Issue Cash Back,2,0.13078457335289717,S79,1,1
+Heartbroken Fans Pay Respects At Public Memorial For Violinist,5,0.164351402446094,S80,1,1
+Veteran Bassist Announces Political Action Committee Funding Rural Education,6,0.1116847075706336,S81,1,1
+Famed Lyricist Cancels Live Performances Citing Inability To Deliver Peak Performance,9,0.11222617175793215,S82,1,1
+Class Action Lawsuit Challenges Legality Of Dynamic Price Hikes,3,0.10974393241522143,S83,1,1
+Mystery Surrounds Sudden Cancellation Of Highly Anticipated Blockbuster Film Release,9,0.10684534672216897,S84,1,1
+Pop Star Faces Call For Apology After Mocking Disabled Fan,7,0.17230447018194228,S85,1,1
+Indie Venues Unite Against Booking Giants Aggressive Buyout Strategy,3,0.0,S86,1,1
+Rock Legend Distances Himself From Bandmates Outrageous Slurs Online,7,0.1465689126808826,S87,1,1
+Artists Sing Together In Moving Memorial Benefit Raising Crucial Funds,8,0.20476193276874788,S88,1,1
+Lawsuit Alleges Promoter Falsified Attendance Records To Avoid Taxes,3,0.10331151205814287,S89,1,1
+Famed Screenwriter Dies From Complications Following Minor Medical Procedure,5,0.19132399063382596,S90,1,1
+Talk Host Distanced From Production Team After Intolerant Slander,7,0.12191453073673558,S91,1,1
+Stolen Digital Barcodes Leave Legitimate Buyers Outside Venue,2,0.0,S92,1,1
+Aggressive Speculative Listing Practices Inflate Small Venue Costs,2,0.1524522330334329,S93,1,1
+Country Legends Gather For Moving In Memoriam Concert At Arena,8,0.16864873266341474,S94,1,1
+Unplanned Fireworks Detonation Damages Main Pavilion Rooftop Structures,1,0.0,S95,1,1
+Indie Artists Stage Silent Vigils Followed By Special Memorial Set,8,0.1851489041508187,S96,1,1
+Supermodel Dumped From Agency Following Intolerant Backstage Video Release,7,0.16143290660854476,S97,1,1
+Faulty Generator Emits Fumes Cutting Short Indie Rock Showcase,1,0.14880332573824603,S98,1,1
+Acclaimed Directors Screenwriting Credit Secretly Scrubbed From Epic Sci Fi,9,0.12317501004545373,S99,1,1
+Rapper Sparks Hot Debate Over Demands For Universal Income,6,0.13496372797470757,S100,1,1
+Reseller Bots Snatch Up Every Seat Within Three Seconds,2,0.0,S101,1,1
+Pop Sensation Dropped From Endorsement Deals Following Discriminatory Comments,7,0.1617723588225666,S102,1,1
+Tragic Accident Claims Life Of Rising Pop Star In Europe,5,0.13876246868848002,S103,1,1
+Bands Come Together For Stirring Acoustic Set Honoring Concert Victims,8,0.15471907031544752,S104,1,1
+Acclaimed Writer Withdraws From Upcoming Live Interviews At Book Festival,9,0.17209153986345474,S105,1,1
+Director Sparks Debate After Showing Divisive Political Ad Mid Concert,6,0.12455520277649587,S106,1,1
+Country Stars Deliver Powerful Tribute At Charity Gathering For Stagehands,8,0.17482853911058943,S107,1,1
+Guitar Virtuoso Drops From Charity Event After Derogatory Backstage Joke,7,0.18593038172981735,S108,1,1
+Broken Balcony Railing Prompts Partial Evacuation Of Roxy Hall,1,0.10555546900815257,S109,1,1
+Beloved Singer Cancelled Tour To Fight Sudden Health Battle,5,0.1684083414046971,S110,1,1
+Pop Star Detained In London After Heated Club Altercation,4,0.15351925398238078,S111,1,1
+Famous Actress Condemned For Sarcastic Social Media Post On Diversity,7,0.2020654418801351,S112,1,1
+Secret Contracts Lock Out Emerging Promoters From Arena Circuits,3,0.10523949405539763,S113,1,1
+Loose Drum Riser Slides Off Platform Mid Solo In Detroit,1,0.13661941681672812,S114,1,1
+Veteran DJ Apologizes After Insensitive Humor Causes Public Backlash,7,0.148335191146943,S115,1,1
+Music Giants Release Emotional Healing Anthem To Aid Victims Fund,8,0.12233163732636257,S116,1,1
+Pop Icon Faces Boycott After Endorsing Divisive Senate Candidate,6,0.1278318455295375,S117,1,1
+Vanguard Director Releases Short Statement Detailing Wish To Address Family Priorities,9,0.1431699391242051,S118,1,1
+Indie Band Criticized For Playing Benefit Concert At Border Wall,6,0.14002085365951103,S119,1,1
+Beloved Indie Drummer Passes Away At Age Thirty Five,5,0.1424076470438577,S120,1,1
+Broadway Star Steps Back From Lead Role To Seek Personal Growth,9,0.17431139327655976,S121,1,1
+Healing Melodies Performance Raising Funds For Traumatized Concertgoers Announced,8,0.13081043957272698,S122,1,1
+Hip Hop Artist Hosts Panel Discussing Criminal Justice Reform,6,0.20615919040669467,S123,1,1
+Shattered Projection Screen Forces Early Exit For Electronic Producer,1,0.12797367450924538,S124,1,1
+Celebrity Designer Sued By Former Employee Over Mandatory Political Contributions,6,0.12799737849918988,S125,1,1
+Fallen Lighting Truss Blocks Emergency Evacuation Lanes Completely,1,0.12037781928873999,S126,1,1
+Sparsely Staffed Entry Gates Generate Massive Bottleneck Turmoil,1,0.12941763267634998,S127,1,1
+State Attorneys General Investigate Secret Fees Hidden From Buyers,3,0.09531522288987129,S128,1,1
+Folk Singer Faces Backlash Over Accidental Discriminatory Joke On Stage,7,0.13873939409351216,S129,1,1
+Bassist Sparks Outrage By Refusing To Play In Capital,6,0.22441427052133342,S130,1,1
+Country Duo Criticized For Staging Gun Rights Benefit Concert,6,0.12936534174501874,S131,1,1
+Exorbitant Processing Fees Double Price Of Indie Tour Tickets,2,0.119911951148401,S132,1,1
+Devoted Fans Weep At Graveside Service For Folk Queen,5,0.13662766118371927,S133,1,1
+Loose Stage Planking Injures Bassist Mid Song In Phoenix,1,0.1702050602937036,S134,1,1
+Falling Speaker Cabinet Narrowly Misses Drummer During Encore,1,0.0,S135,1,1
+Guitarist Arrested After Hotel Room Destructive Rampage In Tokyo,4,0.13718071716548577,S136,1,1
+Unauthorized Resellers Sell Counterfeit Passes To Sold Out Gig,2,0.09809803189784967,S137,1,1
+Soul Stars Stand United At Moving Healing Concert In Chicago,8,0.14440823923438878,S138,1,1
+Country Sensation Hosts Heartfelt Memorial Benefit Gathering In Nashville Today,8,0.15843887383261485,S139,1,1
+Glitched Seating Map Sells Same Row To Two Crowds,2,0.0,S140,1,1
+Undercover Report Exposes Massive Kickbacks Paid To Concert Venue Managers,3,0.11712079989250232,S141,1,1
+Popular Actress Erasing Promotional Material From Digital Platforms For No Reason,9,0.11321045082663564,S142,1,1
+Sudden Heatwave Overpowers Hundreds At Outdoor Acoustic Session,1,0.0,S143,1,1
+Acclaimed Producer Criticized For Sarcastic Slurs Against Immigrant Crews,7,0.16481053677505159,S144,1,1
+Healing Harmony Concert Announced To Support Survivors Of Crowded Rampage,8,0.13318517669079838,S145,1,1
+Movie Mogul Sued For Unfair Eviction By Longtime Tenants,4,0.13819961047936258,S146,1,1
+Heavy Rains Turn Solstice Field Into Muddy Chaos For Revelers,1,0.10266729897238874,S147,1,1
+Artists Voice Frustration Over Exclusive Promoter Deals With Arenas,3,0.1805139571195816,S148,1,1
+Inadequate Crowd Control Measures Lead To Ticket Gate Chaos,1,0.11094867978315474,S149,1,1
+Slippery Stage Surface Leads To Disastrous Fall For Pop Sensation,1,0.177665124115187,S150,1,1
+Folk Singer Announces Immediate Extended Sabbatical To Seek Professional Help,9,0.1276427810346312,S151,1,1
+Choreographer Faces Lawsuit Over Repetitive Racist Remarks In Studio,7,0.15254674374339205,S152,1,1
+Broken Rigging Material Suspends Crimson Horizon Show In Downtown Denver,1,0.10083685992663217,S153,1,1
+Supermodel Detained For Customs Violation Involving Luxury Goods,4,0.0988238173081018,S154,1,1
+Comedian Dropped By Management Team After Discriminatory Stand Up Bit,7,0.1598759417469901,S155,1,1
+Sudden Tour Postponement Triggers Fierce Refund Wars Online,2,0.12556512743807216,S156,1,1
+Federal Trade Commission Launches Probe Into Promoters Monopolistic Practices,3,0.11348111373677555,S157,1,1
+Acoustic Benefit Gig Raises Critical Medical Funds For Injured Dancers,8,0.14765636948262917,S158,1,1
+Singer Offers Direct Retraction After Heated Outburst Offends Millions,7,0.13878311749464656,S159,1,1
+Defective CO2 Blasters Cause Breathing Difficulties For Front Rows,1,0.15555187118215622,S160,1,1
+Veteran Novelist Faces Call For Boycott Over Insensitive Comments,7,0.1594837654868731,S161,1,1
+Folk Icon Sued For Millions Over Disputed Songwriting Credits,4,0.15325130154014716,S162,1,1
+Leaking Roof Ruins Electric Equipment Ending Show Prematurely,1,0.12771298646619988,S163,1,1
+Defective Barrier Gives Way At Packed Horizon Arena Metal Gig,1,0.1335871908093142,S164,1,1
+Famed Producer Steps Down From Recording Giant Ahead Of Press Release,9,0.12140027766657292,S165,1,1
+Pre Sale Code Leak Exploited By Scalping Networks,2,0.11927849733311682,S166,1,1
+Broken Metal Guardrail Sparks Worry At Midnight Amphitheatre,1,0.08233274649911394,S167,1,1
+Ticketing Firm Fines Double After Repeated Violations Of Transparency Law,3,0.11139753456154956,S168,1,1
+Country Star Sells Rights To Entire Back Catalog For Cheap,9,0.12654702796824308,S169,1,1
+Leaked Emails Reveal High Level Coercion In Booking System,3,0.13812544362544282,S170,1,1
+Billion Dollar Lawsuit Alleges Collusion Between Resellers And Promoters,3,0.11469635766604395,S171,1,1
+Talk Show Host Accused Of Plagiarizing Entire Monologue,4,0.1318866860997967,S172,1,1
+Substance Abuse Treatment Center Welcomes Famous Country Singer,4,0.21328627629939115,S173,1,1
+Promoter Faces Fire For Cutting Security Budget At Fest,3,0.14840478416029548,S174,1,1
+Bassist Resigns From Band After Heated Exchange Involving Slurs,7,0.09192032956731512,S175,1,1
+Comedy Star Discloses Regret Over Offensive Skit Targeting Minorities,7,0.12404492636679586,S176,1,1
+Famed Rock Band Announces Global Charity Stream For Incident Victims,8,0.17420292674915547,S177,1,1
+Rock Star Questioned In Connection With High Stakes Casino Theft,4,0.1501870461306738,S178,1,1
+Acclaimed Screenwriter Accused Of Orchestrating Multi Million Dollar Swindle,4,0.11698522599015038,S179,1,1
+Folk Icon Clears Touring Schedule For Unexpected Rest And Recuperation,9,0.0,S180,1,1
+Class Action Suit Claims Company Sells Data Of Music Fans,3,0.1521863439125911,S181,1,1
+Indie Duo Defends Offensive Comments Citing Irony Fueling Anger,7,0.10764918381646581,S182,1,1
+Dynamic Cost Spikes Cause Massive Backlash For Electronic Duo,2,0.1666338412215653,S183,1,1
+Indie Filmmaker Accused Of Pirating Competitors Creative Scripts,4,0.12398131418665014,S184,1,1
+Famous Director Under Investigation After On Set Altercation,4,0.20297920925859128,S185,1,1
+Famed Rapper Regrets Inappropriate Slurs Addressed To Concert Crew,7,0.12449181030391981,S186,1,1
+Reggae Collective Holds Moving Benefit Festival In Remembrance Of Fallen,8,0.13512110370853442,S187,1,1
+Creative Director Passes Away After Long Silent Fight With Illness,5,0.11885491180619062,S188,1,1
+Massive System Glitch Sells Free Tickets For Huge Sums,2,0.151215069997157,S189,1,1
+Moving Memorial Jam Session Raising Thousands For Fallen Stage Technician,8,0.12901395907801133,S190,1,1
+Court Rules Ticket Company Must Divest From Secondary Outlets,3,0.1277599253354068,S191,1,1
+Hidden Insurance Premium Mandatory For High Profile Passes,2,0.10275049552908583,S192,1,1
+Watchdog Warns Of Price Fixing In Electronic Music Booking,3,0.10554001122481263,S193,1,1
+Benefit Concert For Nightclub Victims Raises Millions In Under Hour,8,0.15681176428471766,S194,1,1
+Famous Actor Urges Fans To Vote In Critical Midterm Elections,6,0.1485820083214728,S195,1,1
+Automated Software Sweeps Up All Cheap Admissions In Seconds,2,0.0,S196,1,1
+Folk Duo Star Dies Comfortably Surrounded By Close Family,5,0.1969218950696827,S197,1,1
+Pop Icon Arrested For Reckless Driving In Los Angeles,4,0.27986458520488167,S198,1,1
+Legendary R&B Producer Dies Peacefully In Atlanta Residence,5,0.14328408343766444,S199,1,1
+Unexpected Passing Of Rock Pioneer Shocking Music World Today,5,0.15502166064938655,S200,1,1
+Ticket Resale Loophole Exploits Eager Audiences Nationwide,2,0.0,S201,1,1
+Pop Icon Accused Of Hypocrisy For Using Private Jet Midst Campaign,6,0.11846822739412884,S202,1,1
+Famed Director Regrets Off The Cuff Prejudiced Banter At Luncheon,7,0.10671128745861809,S203,1,1
+Symphony Abruptly Removes Star Cellist From Upcoming Winter Symphony Series,9,0.16457722126369398,S204,1,1
+Justice Department Subpoenas Ticketing Giant Over Unfair Trade Policies,3,0.13985335199767573,S205,1,1
+Acoustic Musicians Unite For Massive Benefit Concert Supporting Affected Families,8,0.11247500462355425,S206,1,1
+Classical Pianist Faces Boycott Over Public Opposition To Welfare Cuts,6,0.12119023289875215,S207,1,1
+Shattered Bandmates Mourn Sudden Death Of Rising Metal Bassist,5,0.1213931883886539,S208,1,1
+Stellar Lineup Confirmed For Benefit Show Honoring Fallen Crew Members,8,0.14134333804594157,S209,1,1
+Emotional Crowd Fills Arena For Healing Benefit After Severe Accident,8,0.13197844118336655,S210,1,1
+Sought After Designer Sued Over Alleged Counterfeit Fashion Lines,4,0.1610961860237352,S211,1,1
+Mourners Gather In London For Private Funeral Of Fashion Icon,5,0.1430026356285538,S212,1,1
+Tears Flow At Private Memorial Service For Famed Novelist,5,0.13973740081115607,S213,1,1
+Songwriter Sued By Co Writer After Highly Prejudiced Threat Broadcasted,7,0.12460318477791418,S214,1,1
+Jazz Legend Battling Severe Illness Cancels International Farewell Tour,5,0.16185965582367767,S215,1,1
+Faulty Rigging Pin Drops Massive Backdrop Onto Blank Stage,1,0.13744042100689624,S216,1,1
+Bassist Arrested In Connection With Rare Instrument Theft Ring,4,0.17692852049384647,S217,1,1
+Vocal Critics Slam Promoters Silence On Stadium Ticket Squeezes,3,0.13369002697444782,S218,1,1
+Famed Actor Drops Out Of Production After Insensitive Text Leak,7,0.160236098339154,S219,1,1
+Beloved Stage Actress Diagnosed With Rare Neurodegenerative Condition,5,0.15172969093804453,S220,1,1
+Theater Star Speaks Out Against Stricter Labor Laws,6,0.15337332587110541,S221,1,1
+Pop Sensation Promotes Peaceful Dialogue Amid Rising Political Polarization,6,0.11629604327871795,S222,1,1
+No Money Back Policy Leaves Stranded Fans Angry In Miami,2,0.1771407847757064,S223,1,1
+Class Action Lawsuit Accuses Ticket Giant Of Anti Competitive Behavior,3,0.1374133562825654,S224,1,1
+Gothic Rock Pioneer Passes Away Leaving Vast Creative Legacy,5,0.1150940716900478,S225,1,1
+Mourners Fill Cathedral For Final Sendoff Of Film Icon,5,0.15232191006709955,S226,1,1
+Power Outage Plunges Whispering Woods Pavilion Into Terrifying Darkness,1,0.18699741837589945,S227,1,1
+Punk Trio Drops Out Of Tour Over Frontmans Prejudiced Rants,7,0.14726876474498674,S228,1,1
+Acclaimed Director Criticized For Insensitive Depiction Of Ethnic Minorities,7,0.11000591828357352,S229,1,1
+Famed Producer Sued For Creating Toxic Discriminatory Workplace Environment,7,0.09861425299856434,S230,1,1
+Whistleblower Claims Promoter Skimped On Medical Services At Show,3,0.11939010037555288,S231,1,1
+Lawsuit Demands Breakdown Of Obscure Promoter Convenience Levies,3,0.21896846779867757,S232,1,1
+Indie Singer Accused Of Forgery Over Rare Memorabilia Auction,4,0.11590578913068855,S233,1,1
+Singer Holds Heartfelt Tribute Set To Commemorate Lost Fan Club Members,8,0.16008278322630667,S234,1,1
+Symphony Conductor Under Scrutiny Following Financial Discrepancy Revelations,4,0.09544323130560978,S235,1,1
+Gothic Rocker Sparking Fierce Outrage With Extreme Political Statements,6,0.11844259796731735,S236,1,1
+Trombone Incident Leaves Jazz Vanguard Frontman With Broken Nose,1,0.10298863366192457,S237,1,1
+Pop Icon Issued Apology Following Insensitive Remarks Directed At Fans,7,0.10058635301702205,S238,1,1
+Confusing Return Voucher Program Outrages Displaced Music Lovers,2,0.16108754103994316,S239,1,1
+Tech Giant Apologizes For Catastrophic Ticket Release Failure,2,0.1277228282817066,S240,1,1
+Crashing Microphone Stand Chips Teeth Of Up And Coming Rapper,1,0.1695323918538326,S241,1,1
+Rock Star Refuses To Perform In States With Lenient Gun Laws,6,0.13845323135721124,S242,1,1
+Beloved Actress Accused Of Plagiarism By Screenwriter Group,4,0.13139807858869154,S243,1,1
+Pop Icon Relocates To Secluded Swiss Chateau Amid Heated Industry Rumors,9,0.16359048243384047,S244,1,1
+Keyboardists Family Requests Privacy While Star Takes Time Out In Desert,9,0.1642540838152063,S245,1,1
+Indie Duo Defends Decisions To Play Private Political Event,6,0.13314006438871395,S246,1,1
+Comedy Star Detained For Flying Drone Near Airport Terminal,4,0.1349159101843175,S247,1,1
+Veteran Director Withdraws From Festival Over Divisive Political Tensions,6,0.1337596194702651,S248,1,1
+Indie Songstress Condemned For Prejudiced Remarks Made In Podcasting Booth,7,0.0,S249,1,1
+Symphony Maestro Announces Retirement Effective Immediately Shocking Orchestral Society,9,0.13885339830367363,S250,1,1
+Acoustic Artist Admits To Falsifying Resume For Major Gig,4,0.16354953766301067,S251,1,1
+Clueless Customer Service Aggravates Denied Ticket Holder Woes,2,0.1222568834021027,S252,1,1
+Internal Document Proves Company Pre Allocated Best Tickets To Scalpers,3,0.33012917300546957,S253,1,1
+Billion Dollar Merger Challenged By Live Music Preservation Groups,3,0.1236179790297367,S254,1,1
+Pop Duo Replaced As Brand Ambassadors For Famous Apparel Company Overnight,9,0.14162000023291843,S255,1,1
+Pop Icon Organizes Star Studded Benefit After Arena Attack Disasters,8,0.13932809018449488,S256,1,1
+Advocates Win Battle Against Ticketing Platforms Restrictive Resell Rules,3,0.14805580213566,S257,1,1
+Indie Songwriter Releases Highly Controversial Protest Anthem Online Today,6,0.12127610677966205,S258,1,1
+Consumer Watchdog Brands Promoters Practices As Legalized Robbery,3,0.1499413097722354,S259,1,1
+Famed Chef Facing Boycott For Using Condescending Slurs In Kitchen,7,0.0,S260,1,1
+Sudden Venue Downsizing Leaves Quarter Of Ticket Holders Cancelled,2,0.1366128426520389,S261,1,1
+Defiant CEO Defends High Surcharges During Congressional Hearing,3,0.11516178746276248,S262,1,1
+Famed Opera Soprano Passes Away At Her Swiss Home,5,0.1888510251981197,S263,1,1
+Artists Unite For Moving Healing Session Celebrating Courage Of Survivors,8,0.13354992533409452,S264,1,1
+Pre Sale Chaos Sparks Calls For Congressional Ticket Inquiry,2,0.13367212647865032,S265,1,1
+Acoustic Artist Sued By Backing Musicians Over Offensive Epithets,7,0.15132688579157894,S266,1,1
+Whistleblower Exposes Internal Profit Sharing Schemes With Secondary Market,3,0.14789227334636196,S267,1,1
+Veteran Drummer Arrested For Out Of Control Public Disturbance,4,0.13470551937054473,S268,1,1
+Rapper Enters No Contest Plea In Disputed Assault Trial,4,0.14966315359235585,S269,1,1
+Broadcasting Pioneer Dies Quietly In Chicago Area Care Facility,5,0.1344828053246223,S270,1,1
+R&B Diva Sparks Debate With Social Media Posts On Election,6,0.22265418081315755,S271,1,1
+Symphony Orchestra Performs Special Healing Concert After Severe Local Tragedy,8,0.09784801500064857,S272,1,1
+Bassist Apologizes After Caught Uttering Highly Offensive Phrases On Stage,7,0.13839296593307493,S273,1,1
+Soul Singer Condemns New Voting Restrictions In Powerful Statement,6,0.13025831823885656,S274,1,1
+Rock Icons Announce Benefit Show Raising Funds For Fire Victims,8,0.15216319090330718,S275,1,1
+Pop Star Vocal Advocacy For Climate Policies Irks Industry Executives,6,0.13288985021086366,S276,1,1
+Shattered Trust As Promoter Ignores Safety Requests From Artists,3,0.13527704212823646,S277,1,1
+Reality TV Star Announces Run For Congress Under Conservative Banner,6,0.2027050800961797,S278,1,1
+Hollywood Mourns Loss Of Legendary Director Who Shaped Cinema,5,0.15982584929125843,S279,1,1
+Indie Rockers Join Healing Initiative Raising Millions After Stage Collapse,8,0.13766494018815356,S280,1,1
+Movie Star Ordered To Pay Damages After Unruly Restaurant Behavior,4,0.15373964700906917,S281,1,1
+Disastrous PR Move Prompts Massive Boycott Of Ticket Firm,3,0.09943587293352911,S282,1,1
+Healing Benefit Concert Series Planned To Assist Injured Security Workers,8,0.19064985083125216,S283,1,1
+Action Star Appears At Heated Rally Advocating Border Security,6,0.12156645116368428,S284,1,1
+Rock Pioneer Sparks Internet Storm Calling For Nuclear Disarmament,6,0.14307923448264154,S285,1,1
+Veteran Character Actor Spotted Without Representative At Downtown Court Clerk,9,0.1399123522282466,S286,1,1
+Veteran Actress Dropped From Feature Film Over Prejudiced Monologue,7,0.1694156089092683,S287,1,1
+Jazz Pianist Accused Of Repeated Slurs In Direct Online Messages,7,0.16037551428060343,S288,1,1
+Popular Actress Campaigns Tirelessly For Gun Regulation Action Plan,6,0.2053961954297512,S289,1,1
+Reality Star Apologizes For Insensitive Comments About Impoverished Communities,7,0.22572147888027294,S290,1,1
+Music Community Unites For Charity Album Honoring Late Folk Singer,8,0.15342915834607737,S291,1,1
+Promoter Faces Backlash Over Unsafe Venue Conditions In Atlanta,3,0.13482585986298945,S292,1,1
+Drama Legend Under Fire For Alleged Secret Offshore Accounts,4,0.1259034480058024,S293,1,1
+Acclaimed Novelist Sparks Furor With Column Siding With Striking Workers,6,0.07574539066337456,S294,1,1
+Heavy Metal Star Accused Of Making Derogatory Comments In Interview,7,0.1801457058934301,S295,1,1
+Veteran Action Star Seen Moving Out Of Lavish California Estate,9,0.21667937161657508,S296,1,1
+Rapper Spotted Exiting Renowned Rehabilitation Center Assisted By Private Drivers,9,0.12898925637863323,S297,1,1
+Symphony Director Suspended Pending Investigation Of Discriminatory Comments,7,0.15534555468711844,S298,1,1
+Action Hero In Critical Condition After Terrible Stunt Accident,5,0.15158982688051162,S299,1,1
+Drama Series Production Halts Indefinitely While Executive Team Evaluates Direction,9,0.13146660137964225,S300,1,1
+Ticketing Platform Faces Outrage For Selling Faulty VIP Perks,3,0.1496522997469242,S301,1,1
+Antitrust Investigation Intensifies Around Global Concert Booking Firm,3,0.16924745303995486,S302,1,1
+Acclaimed Novelist Accused Of Using Ghostwriter For Bestseller,4,0.11142655193990357,S303,1,1
+Tributes Flow For Late Acoustic Songstress Who Touched Millions,5,0.15187296183934745,S304,1,1
+Gothic Rock Icon Passes On After Decades Long Illness,5,0.1086928687942471,S305,1,1
+Outraged Consumer Group Files Brief Against Sneaky Convenience Charges,3,0.0885741155437757,S306,1,1
+Billionaire Promoter Sued By Independent Venues Over Monopoly Tactics,3,0.0,S307,1,1
+Gospel Choir Delivers Moving Tribute At Benefit For Incident Victims,8,0.13623747662836624,S308,1,1
+Fans Gather For Emotional Candlelight Vigil For Folk Legend,5,0.13127383815971136,S309,1,1
+Hip Hop Community Organizes Massive Benefit For Stranded Festival Workers,8,0.22717796309585084,S310,1,1
+Rapper Dropped From Festival Lineup After Unacceptable Outburst Online,7,0.16842873922243326,S311,1,1
+Promoter Blamed For Chaos After Overbooking Historical Amphitheatre,3,0.12463155581715733,S312,1,1
+Broadcaster Faces Backlash After Declaring Stance On Gun Policy,6,0.15258918599837323,S313,1,1
+Jazz Collective Plays Moving Charity Set Honoring Late Venue Operator,8,0.12355253349252306,S314,1,1
+Clumsy Booking Redesign Accidental Double Booking Leaves Hundreds Cold,2,0.09610125860501652,S315,1,1
+Tearful Tributes Flow At Special Memorial Gig In San Francisco,8,0.12150506353941187,S316,1,1
+Folk Singer Barred From Country Following Divisive Border Policy Stance,6,0.16050804355535594,S317,1,1
+Angry Coalition Demands Immediate Cap On Venue Facilities Fees,3,0.09955852622178284,S318,1,1
+Emotional Benefit Jam Session Honors Life Of Fallen Production Crew,8,0.1281457116653531,S319,1,1
+Intense Heat Exhaustion Cases Rise At Solar Echoes Carnival,1,0.14056398470704598,S320,1,1
+Rapper Mysteriously Absent From Highly Publicized Late Night Talk Appearance,9,0.15201632938361506,S321,1,1
+Cancelled Acoustic Tour Leaves Patrons Demanding Full Restitution,2,0.14890395647937055,S322,1,1
+Celebrity Endorsement Of Tax Reform Sparks Widespread Internet Feud,6,0.16956800354988805,S323,1,1
+Outrageous Conveyance Surcharges Add Millions To Box Office,2,0.21914344789122853,S324,1,1
+Private Funeral Arranged For Groundbreaking Soul Singer In Detroit,5,0.13461348665462794,S325,1,1
+Action Star Detained For Crossing International Border Unlawfully,4,0.06529177620812296,S326,1,1
+Country Musicians Announce Tribute Show For Fallen Fans In Texas,8,0.29861807649881406,S327,1,1
+Promoter Accused Of Squeezing Concession Workers Profits For Gain,3,0.09938689022766584,S328,1,1
+Loose Cable Tripping Hazard Cancels Velvet Sky Final Performance,1,0.16406334914405898,S329,1,1
+Slippery Foam Party Stunt Sends Several Dancers To First Aid,1,0.14763396703541196,S330,1,1
+Rigger Error Leaves Trapeze Performer Dangling Over Headliner Set,1,0.1000851186879114,S331,1,1
+Trial Begins For Platinum Producer Facing Tax Evasion Charges,4,0.09415467599422446,S332,1,1
+State Ban Proposed Against Promoters Dynamic Ticket Algorithmic Markups,3,0.13268800888073884,S333,1,1
+Heavy Metal Stars Headlining Free Memorial Concert For Injured Roadies,8,0.11680584469727871,S334,1,1
+Rockers Announce Nationwide Charity Tour Honoring Lost Stage Crew Member,8,0.09533894858239132,S335,1,1
+Veteran Character Actor Battles Serious Illness In Private Clinic,5,0.15392198317150518,S336,1,1
+Arbitrary Zone Pricing Disappoints Budget Conscious Alternative Fanbase,2,0.0,S337,1,1
+Sudden Bleacher Collapse Leaves Multiple Fans With Minor Fractures,1,0.10265388080068634,S338,1,1
+Tributes Pour In After Legendary Bassist Found Dead,5,0.1610981454381772,S339,1,1
+Soul Legend Criticized For Insensitive Insults Hurled At Press Group,7,0.12930987254993404,S340,1,1
+Metal Frontman Issues Public Retraction Following Highly Prejudiced Screed,7,0.11041236328557238,S341,1,1
+Celebrity Chef Accused Of Underpaying Restaurant Staff For Years,4,0.16793377939212015,S342,1,1
+Inoperable Emergency Exit Doors Draw Fire Marshal Wrath Mid Show,1,0.14835332648445157,S343,1,1
+Lead Drummer Released From Band Roster Following Intolerant Statement,7,0.2066388899520956,S344,1,1
+Metal Legend Sued Over Alleged Broken Hotel Room Contract,4,0.13880508282044393,S345,1,1
+Heavy Metal Band Sued For Staging Anti Government Protests Onstage,6,0.13641448758523148,S346,1,1
+Pop Star Sidelined By Rare Vocal Cord Infection Indefinitely,5,0.10623625868527392,S347,1,1
+Stunning Acoustic Tributes Headline Emotional Benefit Night For Hurt Fans,8,0.15274144711756582,S348,1,1
+Sudden Floor Dip Halts Velvet Highway Tour Launch Unpredictably,1,0.0808358113019331,S349,1,1
+Acclaimed Character Actress Loses Life To Rare Immune Disorder,5,0.15440437958799647,S350,1,1
+Rapper Issues Statement Saying He Is Taking Steps To Better Himself,9,0.2438096610965633,S351,1,1
+Resale Giants Face Scrutiny Over Sky High Speculative Sales,2,0.11343757799830098,S352,1,1
+Acclaimed Jazz Pianist Dies Peacefully In Seattle Home,5,0.14089658657862042,S353,1,1
+Singer Launches Non Profit Concert For Safety Upgrades After Mishap,8,0.11925204003236271,S354,1,1
+Rapper Arrested In Midst Of Live Stream Video Shoot,4,0.20183698373565756,S355,1,1
+Hip Hop Star Denies Allegations Of Art Theft,4,0.24828129451041722,S356,1,1
+High Service Fees Make Local Club Show Unaffordable,2,0.17662227381100443,S357,1,1
+Famed Chef Backs Controversial Economic Policies Creating Online Stir,6,0.1525818077928942,S358,1,1
+Celebrity Fitness Guru Indicted In Complex Fraud Case,4,0.12003239357775078,S359,1,1
+Hidden Platinum Pricing Outrages Loyal Followers Of Pop Star,2,0.06946387797250507,S360,1,1
+Dizzying Strobe Light Malfunction Causes Disorientation Among Attendees,1,0.17011752053937387,S361,1,1
+Stage Intruder Collides With Pianist Stopping Classic Recital Short,1,0.15220593049778866,S362,1,1
+Pop Diva Battles Serious Autoimmune Flare Up In London,5,0.15106408014605627,S363,1,1
+Jazz Star Criticized For Praising Controversial Foreign Trade Accords,6,0.061091022363397605,S364,1,1
+Veteran Actress Accused Of Sneaking Stolen Jewelry From Gala,4,0.13553239382841195,S365,1,1
+Indie Band Silent Departure From High Profile Label Raises Questions,9,0.14238090722627847,S366,1,1
+Unexpected Hailstorm Smashes Skylights At Botanical Garden Gig,1,0.0,S367,1,1
+Acoustic Benefit Set Held To Comfort Distressed Local Concertgoers,8,0.14935111701703455,S368,1,1
+Country Star Admitted To Intensive Care After Sudden Stroke,5,0.15534272814967673,S369,1,1
+Devastated Band Cancels Tour Following Lead Singer Sad Demise,5,0.16227984139847199,S370,1,1
+Violinist Sparks Debate With Statements On Controversial Tax Hikes,6,0.11448917702759709,S371,1,1
+Internal Memos Show Board Joked About High Ticket Prices,3,0.12296565334500718,S372,1,1
+Classical Pianists Combine Talents For Benefit Album After Theatre Incident,8,0.14143063437452089,S373,1,1
+Leaked Invoices Show Excessive Charging Of Independent Promoters,3,0.0,S374,1,1
+Scalpers Demand Thousands For Low Tier Seats Online,2,0.3760838661094746,S375,1,1
+New Audit Reveals Promoter Retained Millions In Unclaimed Refunds,3,0.14087588303377477,S376,1,1
+Regulators Probe Exclusive Long Term Contracts Shutting Out Competitors,3,0.1633717901319179,S377,1,1
+Acoustic Trio Postpones Highly Publicized Album Launch Citing Artistic Differences,9,0.12784715412559094,S378,1,1
+Shattered Spotlight Glass Injures Front Row Fans In Seattle,1,0.14053257084053583,S379,1,1
+Soul Singer Leads Massive Demonstration For Immigrant Rights Actions,6,0.1281955804594123,S380,1,1
+Metal Band Silent On Departure Of Founding Member Ahead Of Tour,9,0.14735406791960237,S381,1,1
+Glitched App Double Charges Music Lovers For Golden Circle,2,0.1255414260650152,S382,1,1
+Famed Lyricist Writes Open Letter Advocating Freedom Of Speech,6,0.22267607928430422,S383,1,1
+Violent Crowd Surge Forces Security To Halt Synthwave Extravaganza,1,0.1156489849265985,S384,1,1
+State Officials Examine Deceptive Marketing By Major Festival Promoters,3,0.1444295211169477,S385,1,1
+Torn Canopy Allows Flash Flood To Drench Acoustic Guitarist,1,0.12096780272818417,S386,1,1
+Jazz Artist Criticized For Using Outdated Discriminatory Term In Interview,7,0.16687977174444238,S387,1,1
+Veteran Actor Departs Historical Drama Production Hours Before Shooting Began,9,0.13647010907315743,S388,1,1
+Country Stars Raise Voices At Healing Gig For Injured Attendees,8,0.25069679945960927,S389,1,1
+Famous Producer Detained Following Late Night Traffic Stop Incident,4,0.1504140405390298,S390,1,1
+Rapper Faces Backlash After Criticizing Prominent Immigration Reform Bill,6,0.1376377485059017,S391,1,1
+Stellar Cast Confirmed For Mega Charity Event Healing Broken Communities,8,0.17829421965157768,S392,1,1
+Healing Music Coalition Announces Special Benefit Concert At Historic Hall,8,0.11807625203890348,S393,1,1
+Country Star Dropped From Radio After Inappropriate Insensitive Slur,7,0.20093214458944988,S394,1,1
+Sudden Death Of Electronic Music Pioneer Leaves Community Grieving,5,0.12610834122049358,S395,1,1
+Young Actor Placed On Probation After Chaotic Party Arrest,4,0.12497377252442902,S396,1,1
+Pop Star Facing Deportation Hearing After Drug Offense In Tokyo,4,0.12010765564100755,S397,1,1
+Comedy Star Speaks At Rally Supporting Controversial Education Reform,6,0.13405636048826855,S398,1,1
+Highly Anticipated Sequel Script Sent Back For Drastic Sudden Rewrites Today,9,0.15901499241316644,S399,1,1
+Acclaimed Theater Director In Critical Condition After Brain Aneurysm,5,0.13910164377757325,S400,1,1
+Jazz Artist Excuses Herself From Major European Music Festivals This Season,9,0.30231404683766927,S401,1,1
+Rock Group Issues Vague Statement Apologizing For Unexpected Tour Halt,9,0.09189645242024967,S402,1,1
+Guitar Hero Denounced After Joining Controversial Environmental Advocacy Campaign,6,0.13652790566196088,S403,1,1
+Symphony Conductor Forced Out After Reportedly Hurling Insults At Musicians,7,0.18245461298402627,S404,1,1
+Beloved Indie Star Lost Fight Against Aggressive Lung Illness,5,0.1806703853397536,S405,1,1
+Beloved Broadcaster Faces Arrest For Refusing Court Subpoena,4,0.13322212769997674,S406,1,1
+Public Backlash Mounts Over Promoter Sponsoring Divisive Politician,3,0.12071888591344873,S407,1,1
+Confetti Overload Triggers Smoke Alarms Halting Arena Extravaganza,1,0.0,S408,1,1
+Talented Violinist Accused Of Sneaking Banned Substances Into Hall,4,0.16947087986728485,S409,1,1
+Musicians Assemble For Inspiring Acoustic Benefit Concert After Venue Fire,8,0.16606178392030965,S410,1,1
+Reality TV Star Indicted On Charges Of Federal Wire Fraud,4,0.2062030947120693,S411,1,1
+Rapper Demands Release Of Political Detainees During Award Speech,6,0.1590320584557996,S412,1,1
+Symphony Maestro Recovering In Hospital After Severe Cardiac Event,5,0.14264991383637446,S413,1,1
+Torn Paper Passes Declared Invalid In Retro Gig Dispute,2,0.13433826207472255,S414,1,1
+Inadequate Lighting In Parking Lots Leads To Multiple Pedestrian Mishaps,1,0.10054220247601436,S415,1,1
+Indie Scene Gathers For Tearful Memorial Service Celebrating Lost Drummer,8,0.1324850936766975,S416,1,1
+Pyrotechnics Failure Forces Echo Wave To Cut Their Opening Set Short,1,0.14634447850039173,S417,1,1
+Special Commemoration Night Scheduled To Honor Brave Security Guards Work,8,0.11198165179746723,S418,1,1
+Country Star Abruptly Fires Longtime Manager Ending Ten Year Partnership,9,0.12705379436215736,S419,1,1
+Soundboard Melt Down Forces Early Curfew At Waterfront Pier,1,0.1329784211209911,S420,1,1
+Music Community Raising Healing Funds For Families Impacted By Disastrous Gig,8,0.09997677135737684,S421,1,1
+Extravagant Platinum Markups Price Out Longtime Supporters,2,0.10735866273010196,S422,1,1
+Country Star Enters Rehab Prior To Major National Tour,4,0.15868228309905627,S423,1,1
+Heavy Equipment Truck Crashes Into Backstage Catering Tents,1,0.15185509935817618,S424,1,1
+Rising Hip Hop Star Found Dead In Recording Studio,5,0.26553553973690547,S425,1,1
+Choreographer Defends Sarcastic Insensitive Comments Made Online Insisting Sincerity,7,0.11198663939584301,S426,1,1
+Deceptive Platinum Upgrade Prompts Massive Consumer Affairs Investigation,2,0.08807405207389703,S427,1,1
+Soul Singer Issues Tearful Apology After Offensive Backstage Tirade,7,0.13333634129390604,S428,1,1
+Band Cancels South American Dates Due To Unforeseen Internal Conflicts,9,0.11004921479705769,S429,1,1
+Falling Drone Camera Striking Head Of Acoustic Duo Artist,1,0.14722876445272898,S430,1,1
+Rapper Sparks Widespread Anger After Off The Cuff Discriminatory Jibe,7,0.08347154603506403,S431,1,1
+Keyboardist Diagnosed With Motor Neuron Disease Vows To Continue,5,0.13295477294936978,S432,1,1
+Guitar Virtuoso Cancels Summer Concerts Due To Serious Malady,5,0.17016539630913163,S433,1,1
+Unstable Scaffold Causes Precautionary Evacuation At Zenith Dome,1,0.13937051803662642,S434,1,1
+Famous Comedian Sparks Outrage By Defending Controversial Tax Loopholes,6,0.187038587767813,S435,1,1
+Unannounced Schedule Changes Leave Midnight Partygoers In Limbo,2,0.0,S436,1,1
+Emotional Memorial Gig Honors Victims Of Fatal Stage Collapse Accident,8,0.20719185720034244,S437,1,1
+Heartbroken Fans Hold Worldwide Vigil For Beloved Teen Icon,5,0.13610036424057237,S438,1,1
+Indie Frontman Faces Serious Fraud Charges In New York,4,0.20193025049124788,S439,1,1
+Popular Actor Speaks Out Against Corporate Influence In Democracy,6,0.1440663898950252,S440,1,1
+Action Hero Releases Cryptic Video Denying Claims Raised By Former Partners,9,0.1583079602996362,S441,1,1
+Ticket Giant Fines Escalating For Failing To Display Total Costs,3,0.1754301505595781,S442,1,1
+Folk Legend Endorses Radical Third Party Candidate In New Video,6,0.17791050687521232,S443,1,1
+Indie Artist Signs Away Intellectual Property To Longtime Financial Backers,9,0.12504494318254736,S444,1,1
