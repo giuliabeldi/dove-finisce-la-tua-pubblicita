@@ -33,6 +33,7 @@ cartella principale.
 ```
 ├── 1_prepara_dati.py          # filtra il dataset ed estrae i titoli da etichettare
 ├── 2_unisci_etichette.py      # unisce le etichette, pulisce i dati, divide training e test
+├── 3_baseline_regole.py       # le regole di etichettatura tradotte in codice
 ├── regole_etichettatura.md    # le regole che abbiamo usato per etichettare
 ├── environment.yml            # la "ricetta" dell'ambiente Conda
 ├── data/
@@ -122,10 +123,49 @@ sbilanciato, e questo è il punto di partenza per l'esperimento di data
 augmentation. I dati sono divisi in **756 titoli di training** e **190 di test**,
 mantenendo la stessa percentuale di non adatti in entrambi i gruppi.
 
-### 5. Data augmentation
+### 5. Baseline a regole
+Il professore ci ha fatto notare che le nostre regole esistevano solo come documento.
+Le abbiamo quindi tradotte in codice nello script `3_baseline_regole.py`: per ogni
+regola c'è una lista di parole chiave, e un titolo viene classificato come non
+adatto se contiene almeno una di queste parole (if/else). Questo è il nostro punto
+di partenza, da confrontare poi con il modello di machine learning.
+
+Sul test set la baseline ha una precision di 0,92 sulla classe "non adatto":
+quando segnala un titolo, quasi sempre ha ragione. Però ha una recall di 0,62:
+trova solo 24 dei 39 titoli non adatti. Per la brand safety la recall è la metrica
+più importante, perché un titolo pericoloso che sfugge costa molto più di un falso
+allarme. L'accuracy (0,91) da sola inganna: un classificatore che dicesse sempre
+"adatto" arriverebbe già al 79%.
+
+Gli errori mostrano i limiti delle parole chiave: non riconoscono i rischi impliciti
+(politica senza nomi di politici, malattie, guai legali) e confondono parole con
+significati diversi, come "Cosby Show" o "Suicide Squad". Non abbiamo modificato le
+parole chiave dopo aver visto gli errori sul test, per non falsare il confronto.
+
+**Perché due classi e non una per tipo di rischio.** Abbiamo contato i titoli non
+adatti per tipo di rischio:
+
+| Tipo di rischio | Titoli |
+|---|---|
+| nessuna parola chiave (rischio implicito) | 70 |
+| temi divisivi | 57 |
+| lutti e tragedie | 32 |
+| scandali e accuse | 22 |
+| incidenti a eventi | 5 |
+| problemi di biglietti | 5 |
+| tragedie indirette | 3 |
+| linguaggio offensivo | 1 |
+
+Alcune categorie hanno pochissimi esempi (una ne ha uno solo), quindi un modello non
+potrebbe impararle. Per questo abbiamo scelto una classificazione binaria (adatto e
+non adatto), che garantisce abbastanza esempi per classe. Inoltre più di un terzo
+dei titoli non adatti (70 su 195) non contiene parole chiave: è un rischio che si
+capisce solo dal contesto.
+
+### 6. Data augmentation
 *(in corso)*
 
-### 6. Modello ed esperimenti
+### 7. Modello ed esperimenti
 *(in corso)*
 
 ## Risultati
