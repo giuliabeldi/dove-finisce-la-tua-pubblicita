@@ -34,7 +34,10 @@ cartella principale.
 ├── 1_prepara_dati.py          # filtra il dataset ed estrae i titoli da etichettare
 ├── 2_unisci_etichette.py      # unisce le etichette, pulisce i dati, divide training e test
 ├── 3_baseline_regole.py       # le regole di etichettatura tradotte in codice
+├── 4_augmentation.py          # controlla i titoli sintetici e bilancia il training
+├── 5_addestra.py              # addestra la rete neurale e sceglie gli iperparametri
 ├── regole_etichettatura.md    # le regole che abbiamo usato per etichettare
+├── prompt_dati_sintetici.md   # strumento, parametri e prompt usati per i dati sintetici
 ├── environment.yml            # la "ricetta" dell'ambiente Conda
 ├── data/
 │   ├── da_etichettare_*.csv   # titoli da etichettare (creati da 1_prepara_dati.py)
@@ -42,7 +45,19 @@ cartella principale.
 │   ├── decisioni_dubbi.csv    # le decisioni motivate sui casi dubbi
 │   ├── dataset_finale.csv     # dataset pulito ed etichettato
 │   ├── train.csv              # 80% dei dati, per l'addestramento
-│   └── test.csv               # 20% dei dati, per la valutazione
+│   ├── test.csv               # 20% dei dati, per la valutazione (solo titoli veri)
+│   ├── sintetici_grezzi.csv   # i 495 titoli generati con l'LLM
+│   ├── sintetici_selezionati.csv  # i 444 titoli sintetici usati
+│   └── train_bilanciato.csv   # training reale + titoli sintetici (600 / 600)
+├── risultati/
+│   ├── baseline_regole.csv    # predizioni della baseline sul test set
+│   ├── iperparametri.csv      # tutte le prove di epoche e batch size
+│   └── modelli_migliori.csv   # la combinazione migliore per ciascun training
+├── grafici/
+│   ├── distribuzione_classi.png
+│   ├── matrice_baseline_regole.png
+│   ├── similarita_sintetici.png
+│   └── curve_overfitting.png
 ├── LICENSE
 ├── ACKNOWLEDGMENTS.md
 └── README.md
@@ -74,8 +89,14 @@ Dalla cartella principale del progetto, eseguire gli script in ordine:
 ```bash
 python 1_prepara_dati.py
 python 2_unisci_etichette.py
+python 3_baseline_regole.py
+python 4_augmentation.py
+python 5_addestra.py
 ```
-*(Gli script delle fasi successive verranno aggiunti qui.)*
+I primi due script servono a ricreare i dati da zero; i file etichettati e
+divisi sono comunque già nella cartella `data/`, quindi si può partire anche
+direttamente da `3_baseline_regole.py`. `5_addestra.py` impiega qualche minuto,
+perché addestra la rete 12 volte.
 
 ## Come abbiamo lavorato
 
@@ -163,13 +184,94 @@ dei titoli non adatti (70 su 195) non contiene parole chiave: è un rischio che 
 capisce solo dal contesto.
 
 ### 6. Data augmentation
-*(in corso)*
+Il training era sbilanciato: 600 titoli adatti e solo 156 non adatti. Seguendo
+il suggerimento del professore, abbiamo generato con un LLM nuovi titoli "non
+adatti" invece di duplicare quelli che avevamo.
+
+**Come li abbiamo generati.** Abbiamo usato Google AI Studio (piano gratuito)
+con il modello Gemini Robotics-ER 2 Preview, scelto perché era uno dei pochi
+modelli gratuiti che permetteva di modificare la temperatura. Abbiamo impostato
+una **temperatura alta (1.5)** e **top-p 0.95** per ottenere titoli più vari e
+meno prevedibili; top-k non era disponibile nell'interfaccia. La ricerca Google
+era disattivata, così il modello inventava i titoli invece di copiarli da
+notizie vere. Abbiamo chiesto 55 titoli per ciascuna delle 9 categorie di
+rischio (495 in totale), usando solo **nomi inventati** per non attribuire a
+persone reali fatti negativi mai accaduti. Prompt, parametri e categorie sono
+in [`prompt_dati_sintetici.md`](prompt_dati_sintetici.md).
+
+**Come li abbiamo controllati.** Lo script `4_augmentation.py` toglie i
+duplicati e i titoli troppo corti, poi misura con **TF-IDF e similarità del
+coseno** quanto ogni titolo sintetico assomiglia al titolo vero più vicino. La
+similarità media è **0,14** e nessun titolo supera 0,4 (la soglia di scarto era
+0,6): i sintetici non sono copie dei titoli di HuffPost. Il **74%** delle parole
+dei sintetici non compare nei titoli veri, quindi portano molta varietà
+lessicale. Abbiamo poi scelto 444 sintetici, distribuiti in modo uniforme tra
+le categorie, per arrivare a un **training bilanciato di 1.200 titoli (600 e
+600)**. Il test set non è stato toccato: contiene solo i 190 titoli veri.
+
+**Revisione umana.** Rileggendo i titoli abbiamo trovato alcuni casi ambigui,
+soprattutto nella categoria "eventi negativi solo impliciti": secondo le nostre
+regole alcuni sarebbero adatti (per esempio un'artista che vende le quote del
+suo marchio). È la conferma che i dati generati da un LLM vanno sempre
+controllati da una persona.
 
 ### 7. Modello ed esperimenti
+Il modello è quello visto a lezione (Lecture_04b): **TextVectorization**
+trasforma il titolo in numeri, **Embedding** rappresenta ogni parola con un
+vettore di 16 numeri, **GlobalAveragePooling1D** fa la media dei vettori del
+titolo e un neurone con **sigmoide** restituisce la probabilità che il titolo
+sia non adatto (soglia 0,5). Due livelli di **Dropout (0,2)** riducono
+l'overfitting. Abbiamo adattato due parametri ai nostri dati: lunghezza massima
+del titolo **30 parole** (a lezione 250, pensata per recensioni lunghe) e
+vocabolario di **5.000 parole** (a lezione 10.000).
+
+Lo script `5_addestra.py` addestra la rete su due versioni del training,
+quella normale e quella bilanciata con i sintetici. Per ciascuna tiene da parte
+il 20% come validazione, dopo aver mescolato i dati (nel training bilanciato i
+sintetici erano tutti in fondo). Abbiamo provato **5, 10, 20 e 30 epoche** con
+batch size 32 e **batch size 16 e 64** con 10 epoche. La combinazione migliore
+è scelta sull'F1 della classe "non adatto" in **validazione**, non sul test,
+per non influenzare la valutazione finale. Il seed è fissato a 42.
+
+| Training | Combinazione migliore | Precision test | Recall test | F1 test |
+|---|---|---|---|---|
+| Normale (600 / 156) | qualsiasi: tutte uguali | 0 | 0 | 0 |
+| Bilanciato (600 / 600) | 30 epoche, batch 32 | 0,41 | 0,36 | 0,38 |
+
+**Training normale.** In tutte le prove la rete classifica ogni titolo come
+adatto (accuracy 0,79, recall 0): siccome circa l'80% dei titoli è adatto, è la
+scorciatoia più comoda. È la prova che lo sbilanciamento era un problema reale.
+
+**Training bilanciato.** La rete inizia a riconoscere i titoli non adatti
+(circa uno su tre). In validazione però l'F1 è 0,89, sul test solo 0,38: la
+validazione contiene anche titoli sintetici, il test solo titoli veri. La rete
+riconosce bene i titoli "in stile LLM" ma molto meno quelli veri: ha imparato in
+parte lo stile dei sintetici invece del rischio.
+
+**Overfitting.** Aumentando le epoche cresce la differenza tra accuracy di
+training e di validazione (da -0,02 con 5 epoche a 0,08 con 30). Nelle curve
+della loss (`grafici/curve_overfitting.png`) le due linee si allontanano piano
+piano, ma la loss di validazione continua a scendere: l'overfitting c'è, ma è
+lieve.
+
+### 8. Confronto finale
 *(in corso)*
 
-## Risultati
-*(in corso)*
+## Risultati provvisori
+Sul test set (190 titoli veri, 39 non adatti), classe "non adatto":
+
+| Modello | Precision | Recall | F1 |
+|---|---|---|---|
+| Baseline a regole | 0,92 | 0,62 | 0,74 |
+| Rete neurale, training normale | 0 | 0 | 0 |
+| Rete neurale, training bilanciato | 0,41 | 0,36 | 0,38 |
+
+Per ora la baseline a regole è il modello migliore. Le ragioni principali sono
+tre: abbiamo pochi dati (756 titoli veri, contro le 25.000 recensioni
+dell'esempio visto a lezione), i titoli sono molto corti e quindi contengono
+poca informazione, e le regole contengono conoscenza del dominio che la rete
+dovrebbe ricavare da sola dai dati. Il confronto completo, con le matrici di
+confusione e l'analisi degli errori, sarà nella sezione 8.
 
 ## Limiti
 - Le nostre regole misurano la **brand safety**, cioè i contenuti dannosi per
@@ -184,6 +286,14 @@ capisce solo dal contesto.
 - Lavoriamo solo sui titoli, non sul testo completo degli articoli.
 - La regola "meno di 3 parole" è un'approssimazione: titoli lunghi ma vaghi
   restano nel dataset.
+- I titoli sintetici hanno uno stile diverso da quelli veri (nomi inventati,
+  espressioni ricorrenti): la rete rischia di imparare lo stile dell'LLM invece
+  del rischio. Per questo il test set contiene solo titoli veri.
+- Il modello usato per generare i sintetici è pensato per la robotica e non
+  per la scrittura: l'abbiamo scelto perché era gratuito e permetteva di
+  cambiare la temperatura. Un modello diverso potrebbe dare titoli diversi.
+- Con pochi dati i risultati della rete dipendono molto dalla divisione tra
+  training e validazione: con un seed diverso i numeri potrebbero cambiare.
 
 ## Uso dell'intelligenza artificiale
 Come richiesto dall'AI Act, dichiariamo come abbiamo usato l'AI:
@@ -192,7 +302,12 @@ Come richiesto dall'AI Act, dichiariamo come abbiamo usato l'AI:
 - una parte dei titoli non comuni è stata pre-etichettata con un LLM e poi
   riletta e corretta a mano; i 50 titoli comuni li abbiamo etichettati senza
   alcun aiuto dell'AI;
-- *(da completare con l'uso dell'AI per i dati sintetici)*.
+- i 495 titoli sintetici della data augmentation sono stati generati con
+  Google AI Studio (modello Gemini Robotics-ER 2 Preview, temperatura 1.5,
+  top-p 0.95) e sono dichiarati come tali: nel training bilanciato ogni titolo
+  ha la colonna `sintetico` (1 = generato dall'LLM, 0 = vero). Prompt e
+  parametri sono in [`prompt_dati_sintetici.md`](prompt_dati_sintetici.md).
+  Tutti i nomi sono inventati e i titoli sono stati riletti da noi.
 
 ## Licenza
 Il progetto è rilasciato con licenza **MIT** (vedi [`LICENSE`](LICENSE)).
