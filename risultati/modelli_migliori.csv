@@ -1,0 +1,3 @@
+dati,epoche,batch,acc_train,acc_val,diff_train_val,f1_val,precision_test,recall_test,f1_test
+bilanciato,30,32,0.965,0.887,0.078,0.892,0.412,0.359,0.384
+normale,5,32,0.795,0.789,0.006,0.0,0.0,0.0,0.0
