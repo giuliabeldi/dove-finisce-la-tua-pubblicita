@@ -1,0 +1,5 @@
+modello,precision,recall,f1,accuracy,non_adatti_trovati,falsi_allarmi
+Baseline a regole,0.923,0.615,0.738,0.911,24 su 39,2
+Rete - train normale,0.0,0.0,0.0,0.795,0 su 39,0
+Rete - normale + class_weight,0.485,0.41,0.444,0.789,16 su 39,17
+Rete - train bilanciato,0.412,0.359,0.384,0.763,14 su 39,20

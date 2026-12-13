@@ -23,9 +23,9 @@ ha registrato le decisioni sui casi dubbi e ha sviluppato lo script di
 addestramento della rete neurale e di scelta degli iperparametri
 (5_addestra.py).
 M.Z. ha sviluppato lo script di unione delle etichette e di divisione
-in training e test (2_unisci_etichette.py) e ha scritto nel README la
-sezione sulla baseline a regole.
+in training e test (2_unisci_etichette.py), ha scritto nel README la
+sezione sulla baseline a regole e ha sviluppato lo script di confronto
+finale tra i modelli (6_confronto.py), con l'analisi degli errori.
 Tutte e tre abbiamo etichettato i dati (300 titoli a testa più 50 in comune),
 deciso insieme i casi dubbi e lavorato insieme alla documentazione.
 
-(da aggiornare con la fase di confronto finale)

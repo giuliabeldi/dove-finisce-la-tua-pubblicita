@@ -36,6 +36,7 @@ cartella principale.
 ├── 3_baseline_regole.py       # le regole di etichettatura tradotte in codice
 ├── 4_augmentation.py          # controlla i titoli sintetici e bilancia il training
 ├── 5_addestra.py              # addestra la rete neurale e sceglie gli iperparametri
+├── 6_confronto.py             # confronto finale tra baseline e reti neurali
 ├── regole_etichettatura.md    # le regole che abbiamo usato per etichettare
 ├── prompt_dati_sintetici.md   # strumento, parametri e prompt usati per i dati sintetici
 ├── environment.yml            # la "ricetta" dell'ambiente Conda
@@ -52,12 +53,16 @@ cartella principale.
 ├── risultati/
 │   ├── baseline_regole.csv    # predizioni della baseline sul test set
 │   ├── iperparametri.csv      # tutte le prove di epoche e batch size
-│   └── modelli_migliori.csv   # la combinazione migliore per ciascun training
+│   ├── modelli_migliori.csv   # la combinazione migliore per ciascun training
+│   ├── confronto_modelli.csv  # metriche finali dei quattro modelli
+│   └── errori_confronto.csv   # titoli non adatti trovati e mancati da baseline e rete
 ├── grafici/
 │   ├── distribuzione_classi.png
 │   ├── matrice_baseline_regole.png
 │   ├── similarita_sintetici.png
-│   └── curve_overfitting.png
+│   ├── curve_overfitting.png
+│   ├── matrici_confronto.png
+│   └── confronto_modelli.png
 ├── LICENSE
 ├── ACKNOWLEDGMENTS.md
 └── README.md
@@ -92,11 +97,12 @@ python 2_unisci_etichette.py
 python 3_baseline_regole.py
 python 4_augmentation.py
 python 5_addestra.py
+python 6_confronto.py
 ```
 I primi due script servono a ricreare i dati da zero; i file etichettati e
 divisi sono comunque già nella cartella `data/`, quindi si può partire anche
 direttamente da `3_baseline_regole.py`. `5_addestra.py` impiega qualche minuto,
-perché addestra la rete 12 volte.
+perché addestra la rete 12 volte; `6_confronto.py` circa un minuto.
 
 ## Come abbiamo lavorato
 
@@ -255,23 +261,69 @@ piano, ma la loss di validazione continua a scendere: l'overfitting c'è, ma è
 lieve.
 
 ### 8. Confronto finale
-*(in corso)*
+Lo script `6_confronto.py` mette a confronto quattro modelli sullo **stesso test
+set** (190 titoli veri, 39 non adatti). Le reti vengono riaddestrate con gli
+iperparametri migliori della Fase 5, lo stesso seed e la stessa divisione dei
+dati.
 
-## Risultati provvisori
-Sul test set (190 titoli veri, 39 non adatti), classe "non adatto":
+Oltre ai modelli già visti abbiamo aggiunto la rete con **class_weight**: stessa
+rete e stesso training normale, ma sbagliare un titolo non adatto "costa" 3,85
+volte di più, perché i non adatti sono 3,85 volte più rari (600 / 156). È un
+modo diverso dai dati sintetici per affrontare lo sbilanciamento: invece di
+aggiungere esempi, cambia il peso degli errori. Per un confronto alla pari usa
+gli stessi iperparametri della rete bilanciata (30 epoche, batch 32).
 
-| Modello | Precision | Recall | F1 |
-|---|---|---|---|
-| Baseline a regole | 0,92 | 0,62 | 0,74 |
-| Rete neurale, training normale | 0 | 0 | 0 |
-| Rete neurale, training bilanciato | 0,41 | 0,36 | 0,38 |
+| Modello | Precision | Recall | F1 | Non adatti trovati | Falsi allarmi |
+|---|---|---|---|---|---|
+| Baseline a regole | 0,92 | 0,62 | 0,74 | 24 su 39 | 2 |
+| Rete, training normale | 0 | 0 | 0 | 0 su 39 | 0 |
+| Rete, training normale + class_weight | 0,48 | 0,41 | 0,44 | 16 su 39 | 17 |
+| Rete, training bilanciato (sintetici) | 0,41 | 0,36 | 0,38 | 14 su 39 | 20 |
 
-Per ora la baseline a regole è il modello migliore. Le ragioni principali sono
+Matrici di confusione e grafico a barre sono in `grafici/matrici_confronto.png`
+e `grafici/confronto_modelli.png`. I risultati sono riproducibili: eseguendo lo
+script su due computer diversi abbiamo ottenuto esattamente gli stessi numeri.
+
+**Cosa abbiamo imparato.**
+- La **baseline a regole** resta il modello migliore su tutte le metriche e fa
+  solo 2 falsi allarmi.
+- Lo **sbilanciamento** blocca la rete: senza correzioni dice sempre "adatto".
+  Entrambe le correzioni la sbloccano.
+- Il **class_weight** funziona un po' meglio dei **dati sintetici** (F1 0,44
+  contro 0,38), senza bisogno di generare dati. Una possibile spiegazione è
+  che i sintetici hanno uno stile diverso dai titoli veri, mentre il
+  class_weight lavora solo su titoli veri.
+
+**Analisi degli errori** (baseline contro rete bilanciata, file
+`risultati/errori_confronto.csv`):
+- **11 titoli** li trova solo la baseline: contengono parole chiave precise
+  (*Trump*, *Obama*, *drugs*, *shooting*, *charges*) che la rete, con pochi
+  esempi, non ha imparato a pesare abbastanza.
+- **1 titolo** lo trova solo la rete ("Hulk Hogan Goes On Tweeting Spree
+  Thanking Fans After WWE Cuts Ties"): non ha parole chiave, ma la rete
+  riconosce il contesto negativo.
+- **14 titoli** non li trova nessuno dei due: sono rischi impliciti, che si
+  capiscono solo conoscendo il contesto (per esempio "We All Live In Flint
+  Now", la crisi dell'acqua di Flint, o "The Last Jedi" rimontato senza
+  donne, una polemica di genere). Per riconoscerli servirebbe conoscenza del
+  mondo che né le parole chiave né la nostra piccola rete hanno.
+
+## Risultati
+Il nostro miglior classificatore è la **baseline a regole**: precision 0,92,
+recall 0,62, F1 0,74 sulla classe "non adatto". La rete neurale vista a
+lezione, con i nostri dati, non riesce a superarla. Le ragioni principali sono
 tre: abbiamo pochi dati (756 titoli veri, contro le 25.000 recensioni
 dell'esempio visto a lezione), i titoli sono molto corti e quindi contengono
 poca informazione, e le regole contengono conoscenza del dominio che la rete
-dovrebbe ricavare da sola dai dati. Il confronto completo, con le matrici di
-confusione e l'analisi degli errori, sarà nella sezione 8.
+dovrebbe ricavare da sola dai dati.
+
+La data augmentation con un LLM ha **aiutato** la rete (da F1 0 a 0,38), ma
+meno del previsto: la rete ha imparato in parte lo stile dei titoli sintetici.
+Il class_weight ha dato un risultato leggermente migliore senza dati
+sintetici. Per un uso reale, la strada più promettente sarebbe **combinare**
+i due approcci: usare le regole come primo filtro e un modello per segnalare i
+rischi impliciti che le parole chiave non vedono, con più dati veri
+etichettati.
 
 ## Limiti
 - Le nostre regole misurano la **brand safety**, cioè i contenuti dannosi per
@@ -324,3 +376,4 @@ Fonti e contributi di ciascuna di noi sono descritti in
 - Wei, J. e Zou, K. (2019) 'EDA: Easy Data Augmentation Techniques for
   Boosting Performance on Text Classification Tasks', *Proceedings of
   EMNLP-IJCNLP 2019*.
+
