@@ -1,0 +1,4 @@
+gruppo,titoli,parole diverse / parole totali,similarita media tra loro,similarita con i titoli veri,% parole nuove (mai nei titoli veri)
+originale,55,0.603,0.019,0.148,62.8
+controllo,55,0.791,0.006,0.152,62.0
+simulato (top-k 100),55,0.672,0.015,0.126,68.7
