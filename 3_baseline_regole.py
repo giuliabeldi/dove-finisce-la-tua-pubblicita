@@ -3,7 +3,6 @@
 # e usarle come primo classificatore ("baseline") da confrontare poi con il modello.
 
 import os                          # per creare cartelle
-import re                          # per cercare parole nel testo (espressioni regolari)
 import pandas as pd                # tabelle di dati
 import matplotlib.pyplot as plt    # grafici
 from sklearn.metrics import classification_report, confusion_matrix, ConfusionMatrixDisplay
@@ -33,40 +32,10 @@ plt.savefig("grafici/distribuzione_classi.png")
 plt.close()
 
 # --- 2. Le regole tradotte in parole chiave ---
-# Ogni gruppo corrisponde a una regola di regole_etichettatura.md.
-REGOLE = {
-    "incidenti a eventi": ["injured", "injuries", "crash", "accident", "collapse",
-                           "evacuated", "stampede", "hospitalized", "emergency"],
-    "problemi di biglietti": ["scalper", "scalpers", "resale", "refund", "refunds",
-                              "cancelled", "canceled", "cancels", "postponed", "postpones"],
-    "critiche alla biglietteria": ["ticketmaster", "live nation"],
-    "scandali e accuse": ["arrest", "arrested", "charged", "accused", "accuses", "allegations",
-                          "harassment", "assault", "rape", "raped", "abuse", "misconduct",
-                          "lawsuit", "sues", "sued", "trial", "guilty", "jail", "prison",
-                          "overdose", "drugs", "heroin", "cocaine", "weinstein", "cosby"],
-    "lutti e tragedie": ["dies", "died", "dead", "death", "killed", "rip", "funeral",
-                         "cancer", "suicide", "mourns", "passed away"],
-    "temi divisivi": ["trump", "obama", "clinton", "hillary", "biden", "republican",
-                      "republicans", "democrat", "democrats", "gop", "senator", "election",
-                      "president", "immigration", "abortion", "gun", "guns", "nra",
-                      "terror", "terrorist", "attack", "attacks", "shooting", "war",
-                      "refugee", "refugees"],
-    "linguaggio offensivo": ["racist", "racism", "slur", "slavers"],
-    "tragedie indirette": ["manchester", "orlando", "las vegas", "bataclan", "parkland"],
-}
-# Eccezioni: espressioni innocue che contengono parole "a rischio"
-# (regola sui personaggi e titoli di fantasia).
-ECCEZIONI = ["walking dead"]
+# Le parole chiave e la funzione classifica() sono nel file regole_baseline.py,
+# cosi' le puo' usare anche demo.py senza ricopiarle.
+from regole_baseline import REGOLE, ECCEZIONI, classifica
 
-def classifica(titolo):
-    testo = titolo.lower()
-    for eccezione in ECCEZIONI:
-        testo = testo.replace(eccezione, "")          # togliamo le espressioni innocue
-    for categoria, parole in REGOLE.items():
-        for parola in parole:
-            if re.search(rf"\b{parola}\b", testo):   # \b = solo parole intere
-                return 1, f"{categoria} ({parola})"   # trovata: NON ADATTO
-    return 0, ""                                       # nessuna parola: ADATTO
 
 # --- 3. Applicare le regole ai titoli di test ---
 risultati = test["headline"].apply(classifica)
@@ -102,4 +71,4 @@ non_adatti = dati[dati["etichetta"] == 1].copy()
 non_adatti["tipo"] = non_adatti["headline"].apply(
     lambda t: classifica(t)[1].split(" (")[0] or "nessuna regola")
 print("\nTitoli non adatti per tipo di rischio:")
-print(non_adatti["tipo"].value_counts())    
+print(non_adatti["tipo"].value_counts())
